@@ -12,3 +12,5 @@ seaborn
 google.colab(import files)
 matplotlib
 joblib
+pylatexenc
+json
