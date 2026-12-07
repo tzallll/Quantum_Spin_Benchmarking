@@ -1,6 +1,7 @@
 numpy
-qiskit(import QuantumCircuit)
+qiskit(import QuantumCircuit,transpile)
 qiskit_aer(import AerSimulator)
+from qiskit_aer.noise (import NoiseModel, depolarizing_error, ReadoutError)
 glob
 pandas
 os
@@ -8,8 +9,8 @@ shutil
 sklearn.model_selection(import GroupShuffleSplit)
 sklearn.ensemble(import RandomForestRegressor)
 sklearn.metrics(import mean_absolute_error, mean_squared_error, r2_score)
-from sklearn.model_selection import GroupKFold, learning_curve
-from sklearn.base import clone
+from sklearn.model_selection (import GroupKFold, learning_curve)
+from sklearn.base (import clone)
 seaborn
 google.colab(import files)
 matplotlib
