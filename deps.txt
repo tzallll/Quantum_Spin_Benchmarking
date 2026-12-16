@@ -18,3 +18,5 @@ matplotlib.pyplot
 joblib
 pylatexenc
 json
+subprocess
+sys
